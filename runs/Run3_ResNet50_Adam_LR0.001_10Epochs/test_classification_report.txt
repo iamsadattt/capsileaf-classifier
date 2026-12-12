@@ -1,0 +1,39 @@
+Run: Run3_ResNet50_Adam_LR0.001_10Epochs
+Blind Test Accuracy: 91.98% (149/162)
+95% Wilson CI: [86.76%, 95.25%]
+
+Cultivar                      Precision    Recall  F1-Score   Support
+---------------------------------------------------------------------
+12masi_morich(black)             0.8750    1.0000    0.9333         7
+banana_pepper                    1.0000    1.0000    1.0000         7
+bari_misti_morich-1              1.0000    0.8000    0.8889        10
+black_cobra                      1.0000    1.0000    1.0000        10
+bombai_morich(lomba)             1.0000    0.8750    0.9333         8
+california_wonder                1.0000    1.0000    1.0000        12
+capsicum_sweet_pepper            0.8750    0.8750    0.8750         8
+dhani_morich                     0.6154    1.0000    0.7619         8
+fire_volcano                     0.7000    0.8750    0.7778         8
+green_capsicum                   1.0000    0.7143    0.8333         7
+kajoli                           1.0000    0.9091    0.9524        11
+naga_bombai                      0.9000    1.0000    0.9474         9
+philippine_birdseye_chilli       1.0000    0.7500    0.8571         8
+purple_king_chilli               1.0000    1.0000    1.0000         9
+tal_morich                       1.0000    0.8889    0.9412         9
+thai_phet_hom(hot_fragrant)      1.0000    1.0000    1.0000        11
+thigh_chilli_pepper              0.8333    1.0000    0.9091        10
+uri_uri_chilli                   1.0000    0.8000    0.8889        10
+---------------------------------------------------------------------
+Macro Avg                        0.9333    0.9160    0.9166       162
+Weighted Avg                     0.9388    0.9198    0.9219       162
+
+Top Misclassifications (True -> Predicted):
+  - uri_uri_chilli -> dhani_morich: 2
+  - green_capsicum -> dhani_morich: 2
+  - bari_misti_morich-1 -> fire_volcano: 2
+  - tal_morich -> naga_bombai: 1
+  - philippine_birdseye_chilli -> dhani_morich: 1
+  - philippine_birdseye_chilli -> 12masi_morich(black): 1
+  - kajoli -> thigh_chilli_pepper: 1
+  - fire_volcano -> capsicum_sweet_pepper: 1
+  - capsicum_sweet_pepper -> fire_volcano: 1
+  - bombai_morich(lomba) -> thigh_chilli_pepper: 1

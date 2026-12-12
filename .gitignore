@@ -1,0 +1,17 @@
+# Ignore everything in Thesis_Defence by default
+*
+
+# Allow only the app, metadata, and showcase scripts
+!.gitignore
+!requirements.txt
+!app.py
+!class_names.json
+!dataset_summary_18class.csv
+!step1_split_and_augment.py
+!step2_train_run3_lr001_ep10.py
+!step3_evaluate.py
+
+# Allow ONLY Run 3 artifacts (including the main ~90 MB best_resnet50.pth)
+!runs/
+!runs/Run3_ResNet50_Adam_LR0.001_10Epochs/
+!runs/Run3_ResNet50_Adam_LR0.001_10Epochs/*

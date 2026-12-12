@@ -1,0 +1,13 @@
+{
+  "run_name": "Run3_ResNet50_Adam_LR0.001_10Epochs",
+  "model": "resnet50_IMAGENET1K_V2",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "epochs": 10,
+  "batch_size": 32,
+  "best_epoch": 4,
+  "best_val_acc": 0.93706,
+  "best_val_loss": 0.32021,
+  "blind_test_acc": 0.91975,
+  "total_minutes": 11.1
+}
